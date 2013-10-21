@@ -1,3 +1,5 @@
+# Functional Programming in JavaScript Resources
+
 ## Articles/Blog Posts
 
 * [What's wrong with the for-loop](http://notes-on-haskell.blogspot.sg/2007/02/whats-wrong-with-for-loop.html)
