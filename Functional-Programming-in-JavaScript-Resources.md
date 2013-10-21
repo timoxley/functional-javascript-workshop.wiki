@@ -17,6 +17,7 @@
 * [Allongés](http://allong.es/) by @raganwald
 * [Lemonad](http://www.functionaljs.org) by @fogus
 * [Underscore](http://documentcloud.github.io/underscore/) by @jashkenas
+* [Lodash](https://github.com/lodash/lodash/)
 * [Prelude](http://preludels.com/) by @gkz
 * [Functional](http://osteele.com/sources/javascript/functional/) by @osteele
 * [Bilby](http://bilby.brianmckenna.org/) by @brianmckenna
