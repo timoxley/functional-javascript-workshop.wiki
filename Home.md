@@ -26,3 +26,4 @@
 * [Lazy](https://github.com/dtao/lazy.js) by @dtao
 * [Wu](http://fitzgen.github.io/wu.js/) by @fitzgen
 * [Valentine](https://github.com/ded/valentine) by @ded
+* [Ramda](http://ramdajs.com/) by @buzzdecafe
