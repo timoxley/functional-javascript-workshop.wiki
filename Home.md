@@ -5,7 +5,7 @@
 * [What's wrong with the for-loop](http://notes-on-haskell.blogspot.sg/2007/02/whats-wrong-with-for-loop.html)
 * [Why OO Sucks](http://harmful.cat-v.org/software/OO_programming/why_oo_sucks)
 * [Eloquent Javascript – Chapter 6](http://eloquentjavascript.net/chapter6.html) by @marijnh
-* [DailyJS – Functional Programming](http://dailyjs.com/2012/09/14/functional-programming/) by @nathanielksmith
+* [DailyJS – Functional Programming](http://dailyjs.com/2012/09/13/functional-programming/) by @nathanielksmith
 * [The Little JavaScripter](http://www.crockford.com/javascript/little.html) by @douglascrockford
 
 ## Books
