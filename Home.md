@@ -13,6 +13,7 @@
 * [JavaScript Allongé](https://leanpub.com/javascriptallongesix) by @raganwald
 * [CoffeeScript Ristretto](https://leanpub.com/coffeescript-ristretto) by @raganwald
 * [Functional JavaScript](http://shop.oreilly.com/product/0636920028857.do) by @fogus
+* [Functional Programming in JavaScript](https://www.manning.com/books/functional-programming-in-javascript) by @luijar
 
 ## Grab-Bag Libraries
 
